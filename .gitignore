@@ -1,0 +1,16 @@
+# Jupyter Notebook & Lab temporary files
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Environment & OS files
+.env
+.DS_Store
+Thumbs.db
